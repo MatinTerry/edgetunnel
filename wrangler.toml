@@ -7,3 +7,4 @@ workers_dev = true
 [[kv_namespaces]]
 binding = "KV"
 id = "0ebb89b2fc004d26b92a38235768cb5d"
+# deploy edgetunnel to xiaodou-vless
