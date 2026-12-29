@@ -8,7 +8,7 @@ no_bundle = true
 
 [[rules]]
 type = "ESModule"
-globs = ["**/*.js"]
+globs = ["index.js"]
 
 [observability]
 enabled = true
@@ -20,3 +20,7 @@ id = "0ebb89b2fc004d26b92a38235768cb5d"
 [[routes]]
 pattern = "vless.xiaodou000.cc.cd"
 custom_domain = true
+
+[[routes]]
+pattern = "vless.xiaodou000.cc.cd/*"
+zone_name = "xiaodou000.cc.cd"
